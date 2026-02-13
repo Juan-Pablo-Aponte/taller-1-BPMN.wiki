@@ -1,6 +1,6 @@
 # Análisis del Diagrama BPMN
 
-## 📊 Descripción General del Modelo
+##  Descripción General del Modelo
 
 El diagrama BPMN modelado representa el proceso de agendamiento automatizado de citas médicas utilizando la notación estándar BPMN. La característica principal de este diseño es la minimización de la interacción del paciente mediante un sistema inteligente que genera propuestas automáticas de médico y fecha.
 
@@ -201,9 +201,9 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 - Pool: 1
 - Lanes: 2
 
-## 📌 Conclusión del Análisis
+##  Conclusión del Análisis
 
-Este modelo BPMN representa un **proceso altamente automatizado y centrado en el usuario** que equilibra:
+Este modelo BPMN representa un proceso altamente automatizado y centrado en el usuario que equilibra:
 
 - **Eficiencia:** Reducción drástica de tiempo y pasos
 - **Simplicidad:** Interacción mínima del paciente
