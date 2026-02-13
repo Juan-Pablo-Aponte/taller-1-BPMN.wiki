@@ -161,7 +161,7 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 
 **Iteraciones posibles:** Ilimitadas en el modelo actual
 
-## 🎯 Elementos BPMN Identificados
+##  Elementos BPMN Identificados
 
 ### Tabla Completa de Elementos
 
