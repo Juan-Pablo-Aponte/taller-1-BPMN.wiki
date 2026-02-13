@@ -84,9 +84,9 @@ Indica que la notificación ha sido **enviada exitosamente** y confirma la recep
 - Puede registrar: timestamp de envío, canal utilizado, estado de entrega
 
 **Validaciones que puede incluir:**
-- ✅ Email enviado sin rebote
-- ✅ SMS entregado al operador móvil
-- ⚠️ Puede no garantizar que el paciente leyó el mensaje
+- Email enviado sin rebote
+- SMS entregado al operador móvil
+- Puede no garantizar que el paciente leyó el mensaje
 
 ---
 
@@ -114,11 +114,11 @@ Marca el **final exitoso** del proceso completo de agendamiento de citas. Indica
 
 ---
 
-## 📦 ACTIVIDADES (Activities)
+##  ACTIVIDADES (Activities)
 
 Las actividades representan trabajo realizado dentro del proceso. En este modelo hay 8 actividades divididas entre paciente y sistema.
 
-### 📋 Actividad del Paciente
+###  Actividad del Paciente
 
 #### Selección de Especialidad
 **Símbolo:** Rectángulo con esquinas redondeadas
@@ -145,7 +145,7 @@ Las actividades representan trabajo realizado dentro del proceso. En este modelo
 
 ---
 
-### 🖥️ Actividades del Sistema
+### Actividades del Sistema
 
 #### 1. Consulta la Base de Datos (Médicos)
 **Nombre:** "Consulta la base de datos (médicos)"
