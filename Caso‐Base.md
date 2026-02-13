@@ -134,5 +134,3 @@ Este proceso es crítico para:
 - **Campañas masivas:** Vacunación, jornadas preventivas
 - **Picos de demanda:** Temporada de gripe, emergencias sanitarias
 - **Crecimiento:** Soporta aumento de pacientes sin aumentar personal administrativo
-
-> 📌 **Siguiente paso:** Revisar el [[Análisis del Diagrama BPMN|Analisis-Diagr
