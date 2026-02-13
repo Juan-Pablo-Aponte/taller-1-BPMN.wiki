@@ -1,12 +1,12 @@
 # Elementos BPMN Utilizados
 
-## 📚 Catálogo de Símbolos BPMN del Diagrama
+## Catálogo de Símbolos BPMN del Diagrama
 
 Esta página describe en detalle cada elemento BPMN utilizado en el modelo de agendamiento automatizado de citas médicas, explicando su función específica en el proceso.
 
 ---
 
-## 🔵 EVENTOS (Events)
+## EVENTOS (Events)
 
 Los eventos marcan momentos clave en el proceso: inicio, interrupciones o finalización. En este modelo se utilizan 4 eventos.
 
@@ -82,11 +82,6 @@ Indica que la notificación ha sido **enviada exitosamente** y confirma la recep
 - Marca el fin de la fase de comunicación
 - Confirma que el mensaje salió del sistema
 - Puede registrar: timestamp de envío, canal utilizado, estado de entrega
-
-**Validaciones que puede incluir:**
-- Email enviado sin rebote
-- SMS entregado al operador móvil
-- Puede no garantizar que el paciente leyó el mensaje
 
 ---
 
@@ -386,7 +381,7 @@ SI slot ya ocupado:
 
 ---
 
-## 💎 GATEWAYS (Decisiones)
+## GATEWAYS (Decisiones)
 
 Los gateways controlan el flujo según condiciones o decisiones. En este modelo se utiliza 1 gateway.
 
@@ -455,18 +450,7 @@ CUANDO (decisión == SÍ):
     finalizar_proceso()
 ```
 
-**Mejora sugerida (no implementada):**
-```
-Agregar contador de intentos:
-
-SI intentos > 3:
-   → Ofrecer búsqueda manual
-   → Derivar a atención telefónica
-```
-
----
-
-## ➡️ CONECTORES (Sequence Flows)
+## CONECTORES (Sequence Flows)
 
 **Símbolo:** Flechas continuas (→)
 
@@ -524,7 +508,7 @@ SI intentos > 3:
 
 ---
 
-## 🏊 SWIMLANES (Organización)
+## SWIMLANES (Organización)
 
 Las swimlanes organizan el diagrama por responsables.
 
@@ -579,7 +563,7 @@ Las swimlanes organizan el diagrama por responsables.
 
 ---
 
-## 📋 Resumen de Elementos Utilizados
+## Resumen de Elementos Utilizados
 
 ### Tabla Consolidada
 
@@ -608,9 +592,7 @@ Actividades manuales: 1
 Nivel de automatización: 87.5%
 ```
 
----
-
-## 📖 Interpretación de Símbolos - Guía Rápida
+## Interpretación de Símbolos - Guía Rápida
 ```
 EVENTOS:
 ○        Inicio del proceso
@@ -635,3 +617,4 @@ CONECTORES:
 SWIMLANES:
 ▭        Lane (responsable/rol)
 ```
+
