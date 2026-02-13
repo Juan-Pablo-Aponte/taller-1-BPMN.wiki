@@ -5,6 +5,32 @@
 Esta página describe en detalle cada elemento BPMN utilizado en el modelo de agendamiento automatizado de citas médicas, explicando su función específica en el proceso.
 
 ---
+## Interpretación de Símbolos - Guía Rápida
+```
+EVENTOS:
+○        Inicio del proceso
+○✉       Envío de mensaje
+⊙✉       Fin con mensaje
+⊙        Fin del proceso
+
+ACTIVIDADES:
+┌─────┐
+│     │  Tarea (manual o automatizada)
+└─────┘
+
+GATEWAYS:
+◇ X      Decisión exclusiva (solo una ruta)
+◇ O      Decisión inclusiva (una o más rutas)
+◇ +      Paralelo (todas las rutas)
+
+CONECTORES:
+→        Flujo de secuencia
+--SÍ-->  Flujo condicional
+
+SWIMLANES:
+▭        Lane (responsable/rol)
+```
+
 
 ## EVENTOS (Events)
 
@@ -367,9 +393,9 @@ El sistema **confirma y registra** definitivamente la cita en la base de datos d
 - Datos completos para la notificación
 
 **Validaciones críticas:**
-- ✅ Slot sigue disponible (no fue tomado por otro paciente simultáneamente)
-- ✅ Paciente no tiene otra cita en horario conflictivo
-- ✅ Médico sigue activo y disponible
+- Slot sigue disponible (no fue tomado por otro paciente simultáneamente)
+- Paciente no tiene otra cita en horario conflictivo
+- Médico sigue activo y disponible
 
 **Manejo de errores:**
 ```
@@ -590,31 +616,5 @@ Actividades automatizadas: 7
 Actividades manuales: 1
 
 Nivel de automatización: 87.5%
-```
-
-## Interpretación de Símbolos - Guía Rápida
-```
-EVENTOS:
-○        Inicio del proceso
-○✉       Envío de mensaje
-⊙✉       Fin con mensaje
-⊙        Fin del proceso
-
-ACTIVIDADES:
-┌─────┐
-│     │  Tarea (manual o automatizada)
-└─────┘
-
-GATEWAYS:
-◇ X      Decisión exclusiva (solo una ruta)
-◇ O      Decisión inclusiva (una o más rutas)
-◇ +      Paralelo (todas las rutas)
-
-CONECTORES:
-→        Flujo de secuencia
---SÍ-->  Flujo condicional
-
-SWIMLANES:
-▭        Lane (responsable/rol)
 ```
 
