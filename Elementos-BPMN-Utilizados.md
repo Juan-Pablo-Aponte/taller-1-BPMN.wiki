@@ -23,13 +23,6 @@ Marca el comienzo del proceso cuando el paciente accede al sistema de citas. Est
 - El paciente accede a la sección de citas en la app
 - Se activa la funcionalidad de agendamiento
 
-**Tipo de inicio:** Start Event None (inicio simple sin trigger específico)
-
-**Características:**
-- No tiene trigger externo específico
-- Representa la decisión consciente del paciente de iniciar el proceso
-- Solo puede haber UN evento de inicio en el flujo principal
-
 ---
 
 ### 2. Evento de Mensaje - Inicio (Message Intermediate Throw Event)
