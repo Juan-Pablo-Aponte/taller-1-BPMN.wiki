@@ -2,7 +2,7 @@
 
 ## 📊 Descripción General del Modelo
 
-El diagrama BPMN modelado representa el proceso de **agendamiento automatizado de citas médicas** utilizando la notación estándar BPMN. La característica principal de este diseño es la **minimización de la interacción del paciente** mediante un sistema inteligente que genera propuestas automáticas de médico y fecha.
+El diagrama BPMN modelado representa el proceso de agendamiento automatizado de citas médicas utilizando la notación estándar BPMN. La característica principal de este diseño es la minimización de la interacción del paciente mediante un sistema inteligente que genera propuestas automáticas de médico y fecha.
 
 ### Paradigma del Modelo: Semi-Automatizado
 
@@ -11,13 +11,13 @@ Este proceso implementa un patrón de **"Asistente Inteligente"** donde:
 - El **sistema** asume toda la complejidad de búsqueda, validación y generación de opciones
 - La **interacción es mínima**: Solo 2 decisiones del paciente en todo el flujo
 
-## 🏊 Estructura del Diagrama:
+##  Estructura del Diagrama:
 
 <img width="1174" height="710" alt="Screenshot 2026-02-13 061336" src="https://github.com/user-attachments/assets/45b204e4-9e4e-4984-a72a-f82266bc5634" />
 
-El diagrama utiliza **2 lanes** dentro de un pool denominado "sistema":
+El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 
-### 1️⃣ Lane: Paciente
+###  Lane: Paciente
 **Responsabilidad:** Entrada de requerimientos y decisión final
 
 **Elementos clave:**
@@ -26,11 +26,11 @@ El diagrama utiliza **2 lanes** dentro de un pool denominado "sistema":
 - **Gateway exclusivo (X):** "¿Aprobada?" - Punto de decisión binaria sobre la propuesta del sistema
 
 **Características:**
-- Solo **2 interacciones** en todo el proceso
+- Solo 2 interacciones en todo el proceso
 - **Carga cognitiva mínima:** No necesita revisar calendarios ni comparar médicos
 - **Decisión simple:** Sí/No sobre una propuesta ya validada
 
-### 2️⃣ Lane: Sistema de Citas
+### Lane: Sistema de Citas
 **Responsabilidad:** Generación automática, validación y ejecución
 
 **Elementos clave:**
@@ -57,11 +57,11 @@ El diagrama utiliza **2 lanes** dentro de un pool denominado "sistema":
 - **Evento de fin** (círculo grueso): "Solicitud finalizada"
 
 **Características:**
-- **Automatización completa** de búsqueda y validación
-- **Lógica de reasignación inteligente** que puede variar médico Y/O fecha
-- **Sin intervención manual** en la fase de confirmación
+- Automatización completa de búsqueda y validación
+- Lógica de reasignación inteligente que puede variar médico Y/O fecha
+- Sin intervención manual en la fase de confirmación
 
-## 🔄 Flujo Detallado del Proceso
+##  Flujo Detallado del Proceso
 
 ### Secuencia Completa con Análisis
 ```
