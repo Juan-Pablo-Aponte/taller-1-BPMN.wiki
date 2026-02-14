@@ -36,7 +36,7 @@ En este diagrama se detalla el proceso completo de terminación de empleo, abarc
 
 #### Ver diagrama completo
 
-[[Ver imagen del diagrama](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)
+[Ver imagen del diagrama](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)
 
 ---
 
