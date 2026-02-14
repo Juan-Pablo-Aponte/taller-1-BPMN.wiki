@@ -24,7 +24,7 @@ Esta wiki está organizada en las siguientes secciones:
 2. **[[Análisis del Diagrama BPMN|Analisis-Diagrama]]** - Explicación del modelo creado
 3. **[[Elementos BPMN Utilizados|Elementos-BPMN-Utilizados]]** - Símbolos y su función
 4. **[[Aplicación al Cliente Real|Cliente-Real]]** - Adaptación del modelo (si aplica)
-5. **[[Buenas Prácticas BPMN|Buenas-Practicas]]** - Estándares y recomendaciones
+5. **[[Buenas Prácticas BPMN|Buenas-prácticas-BPMN-y-ejemplos-en-la-industria]]** - Estándares y recomendaciones
 6. **[[Referencias|Referencias]]** - Bibliografía y recursos
 
 ## Archivos del Proyecto
