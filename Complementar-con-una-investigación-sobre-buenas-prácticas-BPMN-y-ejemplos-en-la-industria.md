@@ -91,7 +91,7 @@ En este otro caso el proceso establece la metodología estandarizada para la adq
 
 #### Descripción del proceso
 
-Por otro lado, tenemos este BPMN que mapea cada paso del procesamiento de órdenes online, desde que el cliente agrega artículos al carrito hasta el envío del pedido. Incluye validación de inventario, procesamiento de pago y notificaciones.
+Por otro lado, esta herramienta no ayuda mapear cada paso del procesamiento de órdenes online, desde que el cliente agrega artículos al carrito hasta el envío del pedido. Incluye validación de inventario, procesamiento de pago y notificaciones.
 
 #### Carriles típicos
 
