@@ -39,25 +39,25 @@ Este proceso sigue un enfoque **UX-first** (User Experience primero):
 4. **Selección automática de médico:** El sistema selecciona un médico según:
    - Disponibilidad actual
    - Algoritmo de balanceo de carga
-   - Criterios de priorización (experiencia, calificación, etc.)
 
 5. **Consulta de disponibilidad:** El sistema verifica fechas y horarios disponibles del médico seleccionado
-6. **Selección automática de fecha:** El sistema elige una fecha/hora disponible (típicamente la más próxima)
 
-7. **Presentación de propuesta:** El sistema muestra al paciente:
-   - "Su cita con [Dr. Nombre] el [Fecha] a las [Hora]"
+6. **Presentación de propuesta:** El sistema muestra al paciente:
+   - Las posibles "[Fechas] a las [Horas] con el [Dr. Nombre]"
 
 #### Fase 3: Decisión del Paciente
 8. **Validación:** El paciente evalúa la propuesta
    - **Si aprueba (SÍ):** → Ir a Fase 4
    - **Si rechaza (NO):** → Ir a Fase 2 (Reasignación)
 
-#### Fase 4: Reasignación Automática (Si aplica)
-9. **Nueva consulta de disponibilidad:** El sistema busca alternativas
+#### Fase 4: Reasignación
+9. **Nueva consulta de disponibilidad:** El sistema muestra nuevamente la disponibilidad con ese [Dr. Nombre]
+
+### En caso de que el usuario decida buscar sin seleccionar el [Dr. Nombre] en especifico, el sistema hará una consulta de disponibilidad, en donde tenga las siguientes posibilidades.
 10. **Generación de nueva propuesta:** El sistema puede variar:
     -  **Mismo médico + diferente fecha** (si tiene otras fechas disponibles)
-    -  **Diferente médico + misma fecha** (si otro doctor está disponible ese día)
-    -  **Diferente médico + diferente fecha** (combinación completamente nueva)
+    -  **Diferente médico + misma fecha** (esto aplica únicamente si el usuario selecciona la fecha y la especialidad, es decir, no selecciona un [Dr. Nombre] en especifico)
+    -  **Diferente médico + diferente fecha** (combinación alternativa a la anterior, pero con cambio de fecha)
 
 11. **Retorno a validación:** Presenta nueva propuesta → Volver al paso 8
 
