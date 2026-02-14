@@ -1,10 +1,10 @@
 # Bienvenido al Taller 1 - Modelado BPMN
 
-## 🎯 Propósito del Taller
+## Propósito del Taller
 
 Este proyecto tiene como objetivo aplicar la notación **BPMN 2.0** (Business Process Model and Notation) para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva**, una institución médica de tamaño medio con servicios presenciales y virtuales.
 
-## 📖 Contexto del Caso
+## Contexto del Caso
 
 La Clínica Salud Viva requiere un sistema eficiente de gestión de citas que permita a los pacientes:
 - Seleccionar especialidad médica
@@ -16,7 +16,7 @@ El proceso involucra interacciones entre:
 - **Paciente** (actor principal)
 - **Sistema de citas** (plataforma digital)
 
-## 🗂️ Navegación de la Wiki
+## Navegación de la Wiki
 
 Esta wiki está organizada en las siguientes secciones:
 
@@ -27,7 +27,7 @@ Esta wiki está organizada en las siguientes secciones:
 5. **[[Buenas Prácticas BPMN|Buenas-Practicas]]** - Estándares y recomendaciones
 6. **[[Referencias|Referencias]]** - Bibliografía y recursos
 
-## 📦 Archivos del Proyecto
+## Archivos del Proyecto
 
 - **Diagrama BPMN:** `clase/flujo_citas_medicas_AE.drawio`
 - **Notas de clase:** `clase/notas.md`
