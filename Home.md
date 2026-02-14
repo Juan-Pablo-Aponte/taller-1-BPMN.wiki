@@ -22,7 +22,7 @@ Esta wiki está organizada en las siguientes secciones:
 
 1. **[[Caso Base: Clínica Salud Viva|Caso-Base]]** - Descripción detallada del proceso
 2. **[[Análisis del Diagrama BPMN|Analisis-Diagrama]]** - Explicación del modelo creado
-3. **[[Elementos BPMN Utilizados|Elementos-BPMN]]** - Símbolos y su función
+3. **[[Elementos BPMN Utilizados|Elementos-BPMN-Utilizados]]** - Símbolos y su función
 4. **[[Aplicación al Cliente Real|Cliente-Real]]** - Adaptación del modelo (si aplica)
 5. **[[Buenas Prácticas BPMN|Buenas-Practicas]]** - Estándares y recomendaciones
 6. **[[Referencias|Referencias]]** - Bibliografía y recursos
