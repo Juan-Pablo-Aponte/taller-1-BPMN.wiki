@@ -36,8 +36,6 @@ En este diagrama se detalla el proceso completo de terminación de empleo, abarc
 
 #### Ver diagrama completo
 
-Ver imagen del diagrama
-
 [(https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)
 
 ---
@@ -60,8 +58,6 @@ En este otro caso el proceso establece la metodología estandarizada para la adq
 * **Compuertas**: Decisión de escalamiento basada en complejidad
 
 #### Ver diagrama
-
-Ver imagen del diagrama
 
 [(https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)](https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)
 
@@ -86,8 +82,6 @@ En este otro caso el proceso establece la metodología estandarizada para la adq
 3. Recepción de bienes → Verificación de calidad
 
 #### Ver diagrama
-
-Ver imagen del diagrama
 
 [(https://flowexamples.heflo.com/es/procurement/Adquisicion-Bienes-Servicios-Diagrama.png)](https://flowexamples.heflo.com/es/procurement/Adquisicion-Bienes-Servicios-Diagrama.png)
 
@@ -128,8 +122,6 @@ Finalmente tenemos otro caso en donde se Ilustra cómo se gestionan eficientemen
 4. Recopilación de feedback del cliente
 
 #### Ver diagrama
-
-Ver imagen del diagrama
 
 [(https://flowexamples.heflo.com/es/sales/Servicio-Cliente-Diagrama.png)](https://flowexamples.heflo.com/es/sales/Servicio-Cliente-Diagrama.png)
 
