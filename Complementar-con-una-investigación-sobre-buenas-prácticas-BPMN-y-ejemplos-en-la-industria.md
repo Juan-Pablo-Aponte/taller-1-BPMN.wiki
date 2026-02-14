@@ -38,7 +38,7 @@ En este diagrama se detalla el proceso completo de terminación de empleo, abarc
 
 Ver imagen del diagrama
 
-[(https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)]
+[(https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)](https://flowexamples.heflo.com/es/hr/Terminacion-Empleo-Diagrama.png)
 
 ---
 
@@ -63,7 +63,7 @@ En este otro caso el proceso establece la metodología estandarizada para la adq
 
 Ver imagen del diagrama
 
-[(https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)](https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)]
+[(https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)](https://flowexamples.heflo.com/es/it/Gestion-Incidentes-ITIL-Diagrama.png)
 
 ---
 
@@ -88,7 +88,8 @@ En este otro caso el proceso establece la metodología estandarizada para la adq
 #### Ver diagrama
 
 Ver imagen del diagrama
-[(https://flowexamples.heflo.com/es/procurement/Adquisicion-Bienes-Servicios-Diagrama.png)]
+
+[(https://flowexamples.heflo.com/es/procurement/Adquisicion-Bienes-Servicios-Diagrama.png)](https://flowexamples.heflo.com/es/procurement/Adquisicion-Bienes-Servicios-Diagrama.png)
 
 ---
 
@@ -129,7 +130,8 @@ Finalmente tenemos otro caso en donde se Ilustra cómo se gestionan eficientemen
 #### Ver diagrama
 
 Ver imagen del diagrama
-[(https://flowexamples.heflo.com/es/sales/Servicio-Cliente-Diagrama.png)]
+
+[(https://flowexamples.heflo.com/es/sales/Servicio-Cliente-Diagrama.png)](https://flowexamples.heflo.com/es/sales/Servicio-Cliente-Diagrama.png)
 
 ---
 
