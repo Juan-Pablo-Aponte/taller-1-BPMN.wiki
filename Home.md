@@ -23,12 +23,12 @@ Esta wiki está organizada en las siguientes secciones:
 1. **[[Caso Base: Clínica Salud Viva|Caso-Base]]** - Descripción detallada del proceso
 2. **[[Análisis del Diagrama BPMN|Analisis-Diagrama]]** - Explicación del modelo creado
 3. **[[Elementos BPMN Utilizados|Elementos-BPMN-Utilizados]]** - Símbolos y su función
-4. **[[Aplicación al Cliente Real|Cliente-Real]]** - Adaptación del modelo (si aplica)
+4. **[[Aplicación al Cliente Real|Cliente-Real]]** - **Este por el momento no esta agregado**
 5. **[[Buenas Prácticas BPMN|Buenas-prácticas-BPMN-y-ejemplos-en-la-industria]]** - Estándares y recomendaciones
 
 ## Archivos del Proyecto
 
 - **Diagrama BPMN:** `clase/flujo_citas_medicas_AE.drawio`
-- **Notas de clase:** `clase/notas.md`
+- **Notas de clase:** `parte de la wiki contiene la retroalimentación que se dio en la clase mediante la explicación del diagrama`
 - **Modelo final:** `entrega/modelo-final.drawio`
 - **Informe técnico:** `entrega/informe.md`
