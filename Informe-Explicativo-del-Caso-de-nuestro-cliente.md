@@ -1,4 +1,4 @@
-# Informe de Análisis de Procesos
+#Informe de Análisis de Procesos
 ## Gestión de Encuestas Académicas
 ### Comparación con Caso Base y Propuesta de Mejora
 
@@ -9,46 +9,47 @@
 
 ## 1. Introducción
 
-El presente informe tiene como objetivo analizar el proceso actual de gestión y distribución de informes de encuestas académicas a cargo de Johana, coordinadora del área, en el contexto del curso AREM de la Universidad de La Sabana. Se identifican las principales problemáticas del proceso, se contrastan con el caso base referencial (sistema de citas médicas), y se proponen mejoras justificadas con base en el modelado de procesos realizado.
+El presente informe tiene como objetivo analizar el proceso actual de gestión y distribución de informes de encuestas académicas en el contexto del curso AREM de la Universidad de La Sabana. El proceso involucra tres actores principales: el **Proveedor** del sistema de encuestas, la **Directiva** (representada por Johana, coordinadora del área) y los **Directores de Programa**. Se identifican las principales problemáticas del proceso, se contrastan con el caso base referencial (sistema de citas médicas), y se proponen mejoras justificadas con base en el modelado de procesos realizado mediante diagramas de flujo con swimlanes.
 
 ---
 
 ## 2. Descripción del Proceso Actual
 
-El proceso actual involucra tres actores principales: Johana, el Sistema de gestión de encuestas y los Directores de Programa. A continuación se describe el flujo completo identificado durante el levantamiento de información.
-<img width="1041" height="839" alt="image" src="https://github.com/user-attachments/assets/71e26b35-1835-4df7-8888-a1ccc264f101" />
+El proceso fue modelado en un diagrama de flujo con tres carriles (swimlanes), cada uno correspondiente a uno de los actores del proceso. A continuación se describe el flujo completo.
 
-### 2.1 Programación y Aplicación de la Encuesta
+### 2.1 Rol del Proveedor
 
-Johana es responsable de programar la aplicabilidad de la encuesta en el sistema al mismo tiempo que debe gestionar el envío de la encuesta a los directores de programa. Esta simultaneidad de tareas representa una primera fuente de ineficiencia, ya que ambas actividades recaen sobre la misma persona y deben ejecutarse de forma paralela, sin apoyo automatizado.
+El proceso inicia en el carril del **Proveedor**, quien es el responsable de generar el reporte general de la encuesta dentro del sistema. Una vez generado, el reporte es enviado a la Directiva mediante un mensaje. Este actor no tiene intervención posterior en el flujo; su única responsabilidad es producir y transmitir el reporte consolidado.
 
-### 2.2 Recepción y Procesamiento del Reporte
+### 2.2 Rol de la Directiva
 
-Una vez activa la encuesta, el sistema genera un reporte consolidado con la información de todos los programas académicos. Sin embargo, este reporte es de carácter general y no puede ser compartido directamente con los directores, dado que todos los datos de los distintos programas quedan visibles de forma conjunta. Esto implica que cualquier director podría ver el desempeño de otros programas, lo cual es inapropiado desde el punto de vista de confidencialidad.
+La **Directiva** recibe el reporte general a través del mensaje enviado por el Proveedor. A partir de ese punto, asume la mayor carga operativa del proceso:
 
-Por esta razón, Johana debe construir manualmente informes personalizados para cada director de programa, extrayendo únicamente la información correspondiente a su unidad académica. Este proceso manual es repetitivo, consume tiempo significativo y es altamente susceptible a errores humanos al traspasar datos de un informe a otro.
+1. **Consulta el reporte general:** revisa el contenido consolidado que incluye información de todos los programas académicos.
+2. **Identifica directores y programas:** mapea manualmente qué directores corresponden a qué programas dentro del reporte.
+3. **Filtra datos del programa (manualmente):** extrae de forma manual únicamente la información correspondiente a cada programa, dado que el reporte llega de forma general y no puede compartirse directamente por razones de confidencialidad.
+4. **Crea un archivo Excel para el director:** genera un archivo individualizado con los datos filtrados del programa correspondiente.
+5. **Compuerta de decisión — ¿más programas?:** el flujo verifica si quedan más programas por procesar. Si la respuesta es **sí**, el proceso regresa al paso de filtrado y se repite el ciclo para el siguiente director. Si la respuesta es **no**, se procede al envío.
+6. **Envío del reporte personalizado al director:** una vez que no quedan más programas por procesar, la Directiva envía el archivo Excel personalizado a cada director a través de un mensaje.
 
-### 2.3 Organización y Distribución de Informes
+### 2.3 Rol del Director de Programa
 
-Los informes personalizados son organizados en carpetas digitales por facultad, y dentro de cada carpeta se crea un archivo individual por director de programa. Cada archivo contiene el listado de estudiantes y profesores que aún no han respondido la encuesta. Luego, Johana comparte el archivo correspondiente con cada director.
+El **Director de Programa** es el actor receptor al final del flujo. Recibe el mensaje con su reporte personalizado, lo que marca el cierre del proceso con el estado **proceso finalizado**.
 
-### 2.4 Recordatorios a Profesores
+### 2.4 Problemas Identificados
 
-Existe un paso adicional en el que el sistema debe enviar recordatorios automáticos por Teams a los profesores que no han completado la encuesta, incluyendo el enlace directo para hacerlo. Sin embargo, este mecanismo no siempre funciona de forma automática, y en ocasiones Johana debe intervenir manualmente para garantizar que los mensajes sean enviados.
-
-### 2.5 Problemas Identificados
-
-- El reporte del sistema es general y no permite compartirse directamente por razones de confidencialidad entre programas.
-- Johana debe crear informes personalizados de forma manual para cada programa, lo que genera reprocesos.
-- El proceso es poco eficiente al requerir que una sola persona programe la encuesta y gestione la distribución simultáneamente.
-- El traspaso manual de información entre informes es una fuente recurrente de errores humanos.
-- El envío de recordatorios por Teams no está completamente automatizado, requiriendo intervención manual.
+- El reporte del Proveedor llega de forma consolidada y no puede compartirse directamente con los directores por razones de confidencialidad entre programas.
+- La Directiva debe filtrar y crear archivos manualmente para cada programa, lo que genera un ciclo repetitivo de alto consumo de tiempo.
+- El proceso de filtrado y creación de archivos es completamente manual, lo que lo hace altamente susceptible a errores humanos al traspasar datos de un informe a otro.
+- La Directiva concentra toda la carga operativa del proceso: recepción, identificación, filtrado, creación de archivos y envío.
+- No existe automatización en ningún paso del carril de la Directiva, a diferencia de lo que ocurre en el caso base.
+- El ciclo de repetición (¿más programas?) no tiene un mecanismo de control de calidad; si se omite un programa por error, no hay alerta que lo detecte.
 
 ---
 
 ## 3. Caso Base: Sistema de Citas Médicas
 
-El caso base de referencia corresponde al diagrama de flujo del sistema de agendamiento de citas médicas, modelado con swimlanes para los actores Paciente y Sistema de Citas. Este modelo fue utilizado como referencia estructural para representar el proceso de Johana bajo la misma notación y lógica de flujo.
+El caso base de referencia corresponde al diagrama de flujo del sistema de agendamiento de citas médicas, modelado con swimlanes para los actores **Paciente** y **Sistema de Citas**. Este modelo fue utilizado como referencia estructural para representar el proceso bajo la misma notación y lógica de flujo.
 
 ### 3.1 Descripción del Caso Base
 
@@ -64,54 +65,55 @@ En el sistema de citas médicas, el proceso inicia con la selección de una espe
 
 ---
 
-## 4. Diferencias entre el Proceso de Johana y el Caso Base
+## 4. Diferencias entre el Proceso Actual y el Caso Base
 
-| Dimensión | Caso Base (Sistema de Citas) | Proceso de Johana (Encuestas) |
+| Dimensión | Caso Base (Sistema de Citas) | Proceso Actual (Encuestas) |
 |---|---|---|
-| **Automatización** | Alta: el sistema consulta bases de datos y genera respuestas automáticamente. | Baja: Johana interviene manualmente en la mayoría de pasos del proceso. |
-| **Personalización de salidas** | El sistema asigna la cita a un médico específico de forma individual. | Johana debe crear un informe diferente para cada director manualmente. |
-| **Gestión de errores** | Existe una compuerta de decisión que maneja el rechazo y genera un nuevo intento. | No existe un mecanismo formal de control de errores; los errores se detectan a posteriori. |
-| **Notificaciones** | Automáticas: mensajes de inicio y finalización generados por el sistema. | Parcialmente manuales: los recordatorios por Teams requieren intervención de Johana. |
-| **Separación de responsabilidades** | El paciente y el sistema tienen roles claramente delimitados. | Johana asume simultáneamente múltiples roles: operador, generador y distribuidor de informes. |
-| **Confidencialidad** | La información de cada cita es manejada de forma individual por el sistema. | El sistema genera un reporte consolidado que Johana debe segmentar manualmente para proteger la privacidad. |
-| **Estado final del proceso** | Definido y notificado: solicitud finalizada. | Difuso: no hay un estado formal de cierre del proceso de distribución. |
+| **Automatización** | Alta: el sistema consulta bases de datos y genera respuestas automáticamente. | Nula en la Directiva: el filtrado, la creación de archivos y el envío son completamente manuales. |
+| **Actores involucrados** | Paciente y Sistema de Citas (2 carriles). | Proveedor, Directiva y Director de Programa (3 carriles). |
+| **Personalización de salidas** | El sistema asigna la cita a un paciente específico de forma individual y automática. | La Directiva crea manualmente un archivo Excel diferente para cada director de programa. |
+| **Gestión del ciclo repetitivo** | No aplica: cada solicitud es un flujo independiente. | Existe una compuerta de decisión (¿más programas?) que controla la repetición, pero el ciclo es manual. |
+| **Gestión de errores** | Compuerta de decisión formal que redirige el flujo si la cita no es aprobada. | No existe mecanismo de control de calidad; un programa omitido no genera alerta. |
+| **Carga operativa** | Distribuida entre el paciente y el sistema. | Concentrada casi completamente en la Directiva. |
+| **Confidencialidad** | La información de cada cita es manejada individualmente por el sistema. | El Proveedor entrega un reporte consolidado que la Directiva debe segmentar manualmente para proteger la privacidad entre programas. |
+| **Estado final** | Definido y notificado automáticamente: solicitud finalizada. | Definido visualmente en el diagrama (proceso finalizado), pero el cierre depende de que la Directiva complete manualmente todos los envíos. |
 
 ---
 
 ## 5. Justificaciones y Mejoras Propuestas
 
-Con base en el análisis comparativo anterior, se identifican las siguientes mejoras prioritarias para hacer el proceso de Johana más eficiente, confiable y escalable:
+Con base en el análisis comparativo anterior y en la estructura del diagrama actual, se identifican las siguientes mejoras prioritarias:
 
-### 5.1 Automatización de la Segmentación de Reportes
+### 5.1 Automatización del Filtrado y Generación de Reportes por Programa
 
-**Justificación:** el mayor cuello de botella del proceso es la creación manual de informes personalizados. Esto no solo consume tiempo, sino que introduce errores al traspasar datos entre archivos.
+**Justificación:** el mayor cuello de botella del proceso ocurre en el carril de la Directiva, específicamente en los pasos de filtrado manual y creación de archivos Excel individuales. Este ciclo repetitivo consume tiempo significativo y es la principal fuente de errores humanos.
 
-**Mejora propuesta:** implementar en el sistema la capacidad de generar automáticamente un archivo personalizado por programa, a partir del reporte general, filtrando únicamente los datos del programa correspondiente. Este archivo podría ser compartido directamente con el director desde el sistema, eliminando la intervención manual de Johana.
+**Mejora propuesta:** implementar en el sistema del Proveedor la capacidad de generar automáticamente un archivo personalizado por programa desde el momento en que produce el reporte general, filtrando los datos de cada programa antes del envío. Esto eliminaría los pasos de filtrado manual en el carril de la Directiva y reduciría el ciclo repetitivo a un simple reenvío o notificación.
 
-### 5.2 Automatización Completa de Recordatorios por Teams
+### 5.2 Incorporación de un Control de Calidad en el Ciclo de Repetición
 
-**Justificación:** el envío de recordatorios depende parcialmente de la disponibilidad de Johana, lo que genera inconsistencias y retrasos en la comunicación con los profesores.
+**Justificación:** la compuerta de decisión (¿más programas?) controla si el ciclo continúa, pero no verifica que todos los programas hayan sido procesados correctamente. Un error de omisión pasaría desapercibido.
 
-**Mejora propuesta:** configurar una regla automática en el sistema que envíe el mensaje de recordatorio por Teams con el enlace de la encuesta a todos los profesores que no hayan respondido, en un horario definido, sin requerir intervención humana. Esto se alinea con el modelo de notificaciones automáticas del caso base.
+**Mejora propuesta:** agregar una verificación automática al final del ciclo que contraste los programas procesados contra el listado completo de programas del reporte general. Si alguno fue omitido, el sistema debe generar una alerta antes de proceder al envío.
 
-### 5.3 Incorporación de una Compuerta de Decisión Formal
+### 5.3 Automatización del Envío al Director de Programa
 
-**Justificación:** a diferencia del caso base, el proceso actual no cuenta con una verificación formal del estado de respuesta de cada profesor antes de generar el informe final.
+**Justificación:** actualmente el envío del reporte personalizado es un paso manual a cargo de la Directiva. Si el Proveedor genera los archivos segmentados automáticamente, el envío podría realizarse directamente desde el sistema sin pasar por la Directiva.
 
-**Mejora propuesta:** incluir en el flujo una compuerta de decisión explícita que verifique si el profesor completó la encuesta. Si no lo hizo, se activa el recordatorio automático; si ya respondió, el sistema actualiza el registro como confirmado. Esto reduce los errores y da trazabilidad al proceso.
+**Mejora propuesta:** configurar el sistema del Proveedor para que, una vez generados los archivos personalizados, los envíe automáticamente a cada director de programa, alineando el proceso con el modelo de notificaciones automáticas del caso base.
 
-### 5.4 Definición de un Estado Final del Proceso
+### 5.4 Definición Formal de un Estado de Cierre Verificable
 
-**Justificación:** en el proceso actual no existe un cierre formal. Una vez distribuidos los informes, no hay confirmación ni notificación de que el ciclo se completó.
+**Justificación:** el estado "proceso finalizado" en el carril del Director de Programa depende de que la Directiva haya completado todos los envíos. No existe una confirmación automática de que el proceso se cerró de forma completa y correcta.
 
-**Mejora propuesta:** incorporar un mensaje de finalización automático, similar al del caso base, que notifique a Johana y a los directores cuando el proceso de distribución haya concluido exitosamente. Esto mejora la trazabilidad y permite auditar el proceso.
+**Mejora propuesta:** incorporar un mensaje de confirmación automático hacia la Directiva una vez que todos los directores hayan recibido su reporte, similar al mecanismo de "solicitud finalizada" del caso base. Esto permite auditar el proceso y garantizar trazabilidad.
 
-### 5.5 Separación de Responsabilidades
+### 5.5 Redistribución de la Carga Operativa de la Directiva
 
-**Justificación:** actualmente Johana concentra todas las tareas del proceso, desde la programación de la encuesta hasta la distribución de informes, lo cual es ineficiente y genera una dependencia crítica en una sola persona.
+**Justificación:** el carril de la Directiva concentra cinco pasos operativos consecutivos, todos manuales. Esto genera una dependencia crítica en una sola persona y hace el proceso frágil ante ausencias o errores.
 
-**Mejora propuesta:** redistribuir responsabilidades asignando al sistema las tareas automatizables (generación de reportes, envío de recordatorios, cierre del proceso) y reservando el rol de Johana para la supervisión y validación de calidad del proceso.
+**Mejora propuesta:** con las automatizaciones propuestas en los puntos anteriores, el rol de la Directiva debería limitarse a la supervisión y validación de calidad del proceso, reservando su intervención para excepciones o casos especiales que requieran criterio humano.
 
 ---
 
-> *Este informe fue elaborado en el marco del curso AREM de la Universidad de La Sabana, con base en el levantamiento de información del proceso real y el modelado mediante diagramas de flujo con swimlanes.*
+> *Este informe fue elaborado en el marco del curso AREM de la Universidad de La Sabana, con base en el levantamiento de información del proceso real y el modelado mediante diagramas de flujo con swimlanes. Los actores del proceso corresponden a: Proveedor, Directiva y Director de Programa, según el diagrama construido por el equipo.*
