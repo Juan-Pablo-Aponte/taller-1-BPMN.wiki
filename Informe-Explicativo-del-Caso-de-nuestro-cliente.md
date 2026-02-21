@@ -12,7 +12,8 @@
 El presente informe tiene como objetivo analizar el proceso actual de gestión y distribución de informes de encuestas académicas en el contexto del curso AREM de la Universidad de La Sabana. El proceso involucra tres actores principales: el **Proveedor** del sistema de encuestas, la **Directiva** (representada por Johana, coordinadora del área) y los **Directores de Programa**. Se identifican las principales problemáticas del proceso, se contrastan con el caso base referencial (sistema de citas médicas), y se proponen mejoras justificadas con base en el modelado de procesos realizado mediante diagramas de flujo con swimlanes.
 
 ---
-
+[flujo caso universidad.drawio.pdf](https://github.com/user-attachments/files/25457812/flujo.caso.universidad.drawio.pdf)
+---
 ## 2. Descripción del Proceso Actual
 
 El proceso fue modelado en un diagrama de flujo con tres carriles (swimlanes), cada uno correspondiente a uno de los actores del proceso. A continuación se describe el flujo completo.
