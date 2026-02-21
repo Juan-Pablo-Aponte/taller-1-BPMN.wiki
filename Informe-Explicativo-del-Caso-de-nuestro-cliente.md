@@ -16,6 +16,7 @@ El presente informe tiene como objetivo analizar el proceso actual de gestión y
 ## 2. Descripción del Proceso Actual
 
 El proceso actual involucra tres actores principales: Johana, el Sistema de gestión de encuestas y los Directores de Programa. A continuación se describe el flujo completo identificado durante el levantamiento de información.
+<img width="1041" height="839" alt="image" src="https://github.com/user-attachments/assets/71e26b35-1835-4df7-8888-a1ccc264f101" />
 
 ### 2.1 Programación y Aplicación de la Encuesta
 
