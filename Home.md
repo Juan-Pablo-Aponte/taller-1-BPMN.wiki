@@ -21,7 +21,7 @@ El proceso involucra interacciones entre:
 Esta wiki está organizada en las siguientes secciones:
 
 1. **[[Caso Base: Clínica Salud Viva|Caso-Base]]** - Descripción detallada del proceso
-2. **[[Análisis del Diagrama Clínica Salud Viva|Analisis-Diagrama]]** - Explicación del modelo creado
+2. **[[Análisis del Diagrama Clínica Salud Viva|Analisis-Diagrama-clinica]]** - Explicación del modelo creado
 3. **[[Elementos BPMN Utilizados|Elementos-BPMN-Utilizados]]** - Símbolos y su función
 4. **[[Aplicación al Cliente Real|Cliente-Real]]** - **Este por el momento no esta agregado**
 5. **[[Buenas Prácticas BPMN|Buenas-prácticas-BPMN-y-ejemplos-en-la-industria]]** - Estándares y recomendaciones
