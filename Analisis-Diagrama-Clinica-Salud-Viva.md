@@ -21,7 +21,7 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 **Responsabilidad:** Entrada de requerimientos y decisión final
 
 **Elementos clave:**
-- **Evento de inicio** (círculo simple): Punto de entrada al sistema
+- **Evento de inicio** : Punto de entrada al sistema
 - **Actividad:** "Selección de una especialidad" - Única configuración directa del paciente
 - **Gateway exclusivo (X):** "¿Aprobada?" - Punto de decisión binaria sobre la propuesta del sistema
 
@@ -50,11 +50,11 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 - "Cita asignada" - Confirmación y registro de la cita
 
 #### Eventos de Comunicación
-- **Evento de mensaje - inicio** (círculo con sobre): Inicio del envío de notificación
-- **Evento de mensaje - fin** (círculo grueso con sobre): Confirmación de envío exitoso
+- **Evento de mensaje - inicio** : Inicio del envío de notificación
+- **Evento de mensaje - fin** : Confirmación de envío exitoso
 
 #### Evento de Cierre
-- **Evento de fin** (círculo grueso): "Solicitud finalizada"
+- **Evento de fin** : "Solicitud finalizada"
 
 **Características:**
 - Automatización completa de búsqueda y validación
@@ -65,10 +65,7 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 
 ### Secuencia Completa con Análisis
 ```
-┌─────────────────────────────────────────────────────────────┐
-│ FASE 1: ENTRADA DEL PACIENTE                                │
-└─────────────────────────────────────────────────────────────┘
-
+ FASE 1: ENTRADA DEL PACIENTE                                
 1. [INICIO] → Paciente accede al sistema de citas
    └─ Trigger: Click en "Agendar cita" en plataforma web/móvil
 
