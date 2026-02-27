@@ -20,10 +20,10 @@ El proceso involucra interacciones entre:
 
 Esta wiki está organizada en las siguientes secciones:
 
-1. **[[Caso Base: Clínica Salud Viva|Caso-Base]]** - Descripción detallada del proceso
-2. **[[Análisis del Diagrama Clínica Salud Viva|Analisis-Diagrama-Clinica-Salud-Viva]]** - Explicación del modelo creado
-3. **[[Aplicación al Cliente Real|Informe-Explicativo-del-Caso-de-nuestro-cliente]]** - **Explicación del caso cliente y diferencia con el caso base**
-4. **[[Buenas Prácticas BPMN|Buenas-prácticas-BPMN-y-ejemplos-en-la-industria]]** - Estándares y recomendaciones
+1. **[[Caso Base: Clínica Salud Viva|1.Caso-Base]]** - Descripción detallada del proceso
+2. **[[Análisis del Diagrama Clínica Salud Viva|2.Analisis-Diagrama-Clinica-Salud-Viva]]** - Explicación del modelo creado
+3. **[[Aplicación al Cliente Real|3.Informe-Explicativo-del-Caso-de-nuestro-cliente]]** - **Explicación del caso cliente y diferencia con el caso base**
+4. **[[Buenas Prácticas BPMN|4.Buenas-prácticas-BPMN-y-ejemplos-en-la-industria]]** - Estándares y recomendaciones
 
 ## Archivos del Proyecto
 
