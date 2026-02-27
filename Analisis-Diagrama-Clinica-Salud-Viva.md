@@ -63,92 +63,29 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 
 ##  Flujo Detallado del Proceso
 
-### Secuencia Completa con Análisis
-```
- FASE 1: ENTRADA DEL PACIENTE                                
-1. [INICIO] → Paciente accede al sistema de citas
-   └─ Trigger: Click en "Agendar cita" en plataforma web/móvil
+### Fase 1: Entrada del paciente
 
-2. [Paciente] Selección de especialidad
-   └─ Input: Lista desplegable de especialidades disponibles
-   └─ Output: Especialidad seleccionada (ej: "Cardiología")
+El proceso inicia cuando el paciente entra al sistema de citas desde la página web o la aplicación móvil y hace clic en la opción **“Agendar cita”**.
+Luego, el paciente selecciona la especialidad médica que necesita, por ejemplo cardiología, a partir de una lista de opciones disponibles.
 
-┌─────────────────────────────────────────────────────────────┐
-│ FASE 2: GENERACIÓN AUTOMÁTICA INICIAL                       │
-└─────────────────────────────────────────────────────────────┘
+---
 
-3. [Sistema] Consulta BD médicos
-   └─ Query: SELECT * FROM medicos WHERE especialidad = [seleccionada] AND activo = true
-   └─ Output: Lista de médicos disponibles para esa especialidad
+### Fase 2: Propuesta automática de la cita
 
-4. [Sistema] Selección automática de médico
-   └─ Algoritmo: Priorización por disponibilidad, balanceo de carga, calificación
-   └─ Output: Médico asignado (ej: "Dr. Juan Pérez")
+Después de que el paciente elige la especialidad, el sistema busca en la base de datos los médicos que estén activos y correspondan a esa especialidad.
+Con esa información, el sistema asigna automáticamente un médico, teniendo en cuenta factores como la disponibilidad y la carga de trabajo.
 
-5. [Sistema] Consulta BD disponibilidad
-   └─ Query: SELECT fechas_disponibles FROM agenda WHERE medico_id = [seleccionado]
-   └─ Output: Fechas/horarios libres del médico
+Una vez seleccionado el médico, el sistema revisa su agenda y elige el horario más cercano disponible.
+Con estos datos, se le muestra al paciente una propuesta de cita que incluye el nombre del médico y la fecha y hora asignadas. En este punto, el paciente puede **aprobar o rechazar** la cita propuesta.
 
-6. [Sistema] Selección automática de fecha
-   └─ Algoritmo: Fecha más próxima disponible
-   └─ Output: Fecha/hora asignada (ej: "15 Feb 2026, 10:00 AM")
+---
 
-7. [Sistema] Presentación de propuesta al paciente
-   └─ UI: "Su cita con Dr. Juan Pérez el 15 Feb 2026 a las 10:00 AM"
-   └─ Botones: [Aprobar] [Rechazar]
+### Fase 3: Decisión del paciente
 
-┌─────────────────────────────────────────────────────────────┐
-│ FASE 3: DECISIÓN DEL PACIENTE                               │
-└─────────────────────────────────────────────────────────────┘
+Si el paciente **aprueba** la cita, el sistema la registra como confirmada, guarda la información y envía una notificación al paciente por correo electrónico y mensaje de texto con todos los detalles. El proceso termina cuando la confirmación ha sido enviada correctamente.
 
-8. [GATEWAY - Paciente] ¿Aprobada?
-
-   ┌──────────────────────────────────────────────────────────┐
-   │ CAMINO A: SÍ (Aprobación)                                │
-   └──────────────────────────────────────────────────────────┘
-   
-   9a. [Sistema] Cita asignada
-       └─ Acción: INSERT INTO citas (paciente, medico, fecha, estado)
-       └─ Estado: "Confirmada"
-   
-   10a. [Sistema] Evento: Inicio mensaje
-        └─ Trigger: Activación del motor de notificaciones
-   
-   11a. [Sistema] Envío de notificación
-        └─ Canales: Email + SMS
-        └─ Contenido: Confirmación con detalles completos
-        └─ Template: "Cita confirmada con Dr. [Nombre]..."
-   
-   12a. [Sistema] Evento: Finalización mensaje
-        └─ Confirmación: Mensaje enviado exitosamente
-   
-   13a. [FIN] Solicitud finalizada
-        └─ Estado final: Proceso completado con éxito
-
-   ┌──────────────────────────────────────────────────────────┐
-   │ CAMINO B: NO (Rechazo)                                   │
-   └──────────────────────────────────────────────────────────┘
-   
-   9b. [Sistema] Consulta BD disponibilidad (segunda vez)
-       └─ Query: Buscar alternativas excluyendo la propuesta rechazada
-   
-   10b. [Sistema] Nueva fecha
-        └─ Lógica de reasignación:
-            • OPCIÓN 1: Mismo médico + diferente fecha
-              └─ Si el Dr. Pérez tiene otros horarios disponibles
-            
-            • OPCIÓN 2: Diferente médico + misma fecha
-              └─ Si otro cardiólogo está disponible el 15 Feb a las 10:00 AM
-            
-            • OPCIÓN 3: Diferente médico + diferente fecha
-              └─ Combinación completamente nueva
-        
-        └─ Criterio de selección: Algoritmo busca la mejor alternativa disponible
-   
-   11b. [RETORNA AL GATEWAY] Presenta nueva propuesta
-        └─ Volver al paso 8: "Su cita con Dr. María López el 16 Feb 2026 a las 2:00 PM"
-        └─ Ciclo continúa hasta que paciente apruebe
-```
+Si el paciente **rechaza** la cita, el sistema busca nuevas opciones disponibles. Estas pueden ser otro horario con el mismo médico, el mismo horario con otro médico, o una combinación diferente de médico y fecha.
+Luego, el sistema presenta una nueva propuesta al paciente y el proceso se repite hasta que la cita sea aceptada.
 
 ### Análisis del Loop de Reasignación
 
