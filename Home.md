@@ -2,7 +2,7 @@
 
 ## Propósito del Taller
 
-Este proyecto tiene como objetivo aplicar la notación BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva** y el proceso de generación de reportes a directores de programa relacionados a la encuesta de satisfacción que realiza la Universidad de La Sabana.
+Este proyecto tiene como objetivo aplicar la notación BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva** y el proceso de generación de reportes a directores de programa relacionados a la encuesta de satisfacción que realiza la **Universidad de La Sabana**.
 
 ## Contexto de Cada caso
 
