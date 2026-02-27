@@ -68,7 +68,6 @@ El diagrama utiliza 2 lanes dentro de un pool denominado "sistema":
 El proceso inicia cuando el paciente entra al sistema de citas desde la página web o la aplicación móvil y hace clic en la opción **“Agendar cita”**.
 Luego, el paciente selecciona la especialidad médica que necesita, por ejemplo cardiología, a partir de una lista de opciones disponibles.
 
----
 
 ### Fase 2: Propuesta automática de la cita
 
@@ -77,8 +76,6 @@ Con esa información, el sistema asigna automáticamente un médico, teniendo en
 
 Una vez seleccionado el médico, el sistema revisa su agenda y elige el horario más cercano disponible.
 Con estos datos, se le muestra al paciente una propuesta de cita que incluye el nombre del médico y la fecha y hora asignadas. En este punto, el paciente puede **aprobar o rechazar** la cita propuesta.
-
----
 
 ### Fase 3: Decisión del paciente
 
