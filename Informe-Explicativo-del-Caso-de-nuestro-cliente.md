@@ -1,5 +1,7 @@
 #Informe de Análisis de Procesos
+
 ## Gestión de Encuestas Académicas
+
 ### Comparación con Caso Base y Propuesta de Mejora
 
 **Curso:** AREM — Universidad de La Sabana  
