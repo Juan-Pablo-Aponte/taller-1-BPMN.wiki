@@ -2,9 +2,9 @@
 
 ## Propósito del Taller
 
-Este proyecto tiene como objetivo aplicar la notación BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva**, una institución médica de tamaño medio con servicios presenciales y virtuales.
+Este proyecto tiene como objetivo aplicar la notación BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva** y el proceso de generación de reportes a directores de programa relacionados a la encuesta de satisfacción que realiza la Universidad de La Sabana.
 
-## Contexto del Caso
+## Contexto de Cada caso
 
 La Clínica Salud Viva requiere un sistema eficiente de gestión de citas que permita a los pacientes:
 - Seleccionar especialidad médica
@@ -15,6 +15,7 @@ La Clínica Salud Viva requiere un sistema eficiente de gestión de citas que pe
 El proceso involucra interacciones entre:
 - **Paciente** (actor principal)
 - **Sistema de citas** (plataforma digital)
+
 
 ## Navegación de la Wiki
 
