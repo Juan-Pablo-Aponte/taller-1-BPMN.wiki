@@ -2,7 +2,7 @@
 
 ## Propósito del Taller
 
-Este proyecto tiene como objetivo aplicar la notación **BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva**, una institución médica de tamaño medio con servicios presenciales y virtuales.
+Este proyecto tiene como objetivo aplicar la notación BPMN para modelar el proceso de agendamiento de citas médicas de la **Clínica Salud Viva**, una institución médica de tamaño medio con servicios presenciales y virtuales.
 
 ## Contexto del Caso
 
