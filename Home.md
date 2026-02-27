@@ -16,7 +16,16 @@ El proceso involucra interacciones entre:
 - **Paciente** (actor principal)
 - **Sistema de citas** (plataforma digital)
 
+La Universidad de La Sabana requiere mejorar el proceso actual de gestión y distribución de los informes de encuestas académicas. Actualmente, este proceso presenta varias actividades manuales que dificultan la eficiencia y la personalización de la información enviada a los programas académicos.
+- Se recibe un reporte general
+- Analizado por la directiva
+-Filtrados por programa académico
+-Enviados de forma personalizada a cada director de programa
 
+El flujo del proceso involucra la interacción entre los siguientes actores:
+-Directiva,representada por la coordinadora del área, quien recibe el reporte por parte del proveedor externo.
+-Directiva, representada por la coordinadora del área, quien revisa el reporte, identifica los programas y realiza la segmentación de la información.
+-Directores de Programa, quienes reciben el informe personalizado correspondiente a su programa académico.
 ## Navegación de la Wiki
 
 Esta wiki está organizada en las siguientes secciones:
